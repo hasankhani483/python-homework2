@@ -1,28 +1,31 @@
-def tabeh(x):
+import math as mooz
+
+def func1(x):
     if x >= 0:
-        return (x ** 3) ** 0.5
-    else:
+        return mooz.sqrt(x**3)
+    elif x <= 0:
         return (x / 2) + 1
-
-def zooj(num):
-    if num % 2 == 0:
-        return True
     else:
-        return False
+        return 0
 
-def ghadr(x):
+func1(145)
+
+def zoj_fard(x):
+    if x % 2 == 0:
+        return "zoj"
+    else:
+        return "fard"
+
+zoj_fard(4)
+
+def func2(x):
     if x < 0:
-        return -x
+        return x * -1
     else:
         return x
 
-print(tabeh(4))
-print(tabeh(-2))
-print(zooj(10))
-print(zooj(7))
-print(8 % 2 == 0)
-print(4 % 2 == 0)
-print(ghadr(-1))
-print(ghadr(-2))
+func2(-20)
+
+
 
 
